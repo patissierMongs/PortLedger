@@ -13,3 +13,8 @@
 !.github/
 !.github/workflows/
 !.github/workflows/windows.yml
+!docs/
+!docs/images/
+!docs/images/start.png
+!docs/images/review.png
+!docs/images/report.png
