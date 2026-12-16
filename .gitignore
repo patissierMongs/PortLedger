@@ -1,0 +1,15 @@
+# Only project source, build instructions and synthetic examples belong in Git.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!build.cmd
+!package.ps1
+!example.csv
+!src/
+!src/*.cs
+!tests/
+!tests/Checks.cs
+!.github/
+!.github/workflows/
+!.github/workflows/windows.yml

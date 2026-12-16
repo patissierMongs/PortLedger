@@ -1,0 +1,13 @@
+host,proto,port,state
+alpha.example,tcp,443,open
+alpha.example,tcp,80,open
+alpha.example,tcp,8080,unknown
+beta.example,udp,123,open
+beta.example,tcp,443,open
+beta.example,tcp,8443,closed
+gamma.example,udp,53,open
+gamma.example,tcp,80,unknown
+gamma.example,tcp,443,open
+delta.example,tcp,8080,open
+delta.example,udp,123,open
+delta.example,tcp,443,open
